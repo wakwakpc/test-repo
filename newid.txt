@@ -1,0 +1,12 @@
+str a = "try";
+int aa = 11;
+showln("Hello, World!" + a);
+calc((9.5+19.5)^2);
+    int age = 21;
+    str name = "Byry";
+    bln isGood = False;
+    int b = calc(age+aa);
+    show("Age     : " + age + \n);
+calc(8.5*2+aa+3);
+int number=roi("Enter a Number: ");
+show("your number is: "+number);

@@ -1,0 +1,14 @@
+
+“BioTactics: Immunity Rising”,Designing a Real-Time Strategy Game to Simulate the Human Immune Response
+Story:
+	Story takes place in the distant future where experts believed that the common infections and viruses are totally eliminated since their cases seems to be completely inactive in years. But in reality they just grew smarter, faster and even more viral than before. All those years they are just growing, adapting and waiting for their time to strike. They seem to grow more advanced and now able to adapt through counter measures in real time. Because of this and the advancement of nano technology, scientist created Command Unit A01, an AI to lead immune cells to catch up to rapidly mutating pathogens. Either it succeed or the body will suffer from infectious domination.
+Gameplay:
+	Player needs to strategize how to juggle gaining resources and building an army   to fight pathogen inspired enemies. Player upgrades and units are based on properties of different types of immune system cells. Enemy units are also inspired by pathogen properties and mutates the same way.
+Objective:
+To design an easier real time strategy based game about how the body fights pathogens. The game introduces how immune system cells detect, adapt and fight pathogens inside the body. Also, it introduces how pathogens adapt to the body’s countermeasures and how it keeps spreading.
+Core Concepts to be tackled:
+How the body detects and fights pathogen
+Properties of immune system cells
+Properties of pathogens
+How immune cells adapt to pathogen
+How pathogen mutates
